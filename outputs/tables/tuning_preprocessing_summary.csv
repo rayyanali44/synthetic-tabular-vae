@@ -1,0 +1,4 @@
+preprocessing,ks,corr_diff,score,frac_outside,n_negative,val_kl
+log_standard,0.1742,0.2227,0.3969,0.0836,609.3333,2.7757
+quantile,0.1395,0.2349,0.3744,0.0,0.0,3.3664
+standard,0.1851,0.2311,0.4162,0.1137,913.0,2.7155

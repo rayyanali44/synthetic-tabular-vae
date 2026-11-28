@@ -1,0 +1,4 @@
+prep_kind,quantile
+latent,4
+hidden,128
+beta,1.0

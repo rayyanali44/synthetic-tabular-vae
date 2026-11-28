@@ -1,0 +1,5 @@
+,ks,ks,corr_diff,corr_diff,score,score,frac_outside,frac_outside,n_negative,n_negative
+,mean,std,mean,std,mean,std,mean,std,mean,std
+model,,,,,,,,,,
+CVAE,0.1402,0.0053,0.2189,0.0133,0.3592,0.0111,0.0,0.0,0.0,0.0
+VAE,0.1439,0.0049,0.2237,0.0069,0.3677,0.0075,0.0,0.0,0.0,0.0
