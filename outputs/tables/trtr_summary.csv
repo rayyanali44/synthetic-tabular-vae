@@ -1,0 +1,5 @@
+,accuracy,accuracy,f1,f1,roc_auc,roc_auc
+,mean,std,mean,std,mean,std
+classifier,,,,,,
+LogReg,0.9825,0.0,0.9861,0.0,0.9954,0.0
+RandomForest,0.9544,0.0039,0.9641,0.0032,0.9936,0.0013
