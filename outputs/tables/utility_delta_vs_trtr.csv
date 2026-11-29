@@ -3,10 +3,10 @@ LogReg,CTGAN,Augmented,1,0.0,0.0,0.0008
 LogReg,CTGAN,Augmented,2,-0.0018,-0.0014,0.0013
 LogReg,CTGAN,TSTR,1,-0.0509,-0.0391,-0.0176
 LogReg,CTGAN,TSTR,2,-0.0579,-0.0446,-0.0169
-LogReg,CVAE (ours),Augmented,1,-0.0175,-0.0138,-0.0034
-LogReg,CVAE (ours),Augmented,2,-0.014,-0.0109,-0.0036
-LogReg,CVAE (ours),TSTR,1,-0.0263,-0.0201,-0.0042
-LogReg,CVAE (ours),TSTR,2,-0.0193,-0.0148,-0.0038
+LogReg,CVAE (ours),Augmented,1,-0.0228,-0.0186,-0.0025
+LogReg,CVAE (ours),Augmented,2,-0.0368,-0.0302,-0.0033
+LogReg,CVAE (ours),TSTR,1,-0.0421,-0.0347,-0.0063
+LogReg,CVAE (ours),TSTR,2,-0.0439,-0.0364,-0.0062
 LogReg,Gaussian Copula,Augmented,1,-0.0351,-0.0272,-0.002
 LogReg,Gaussian Copula,Augmented,2,-0.0439,-0.0351,-0.006
 LogReg,Gaussian Copula,TSTR,1,-0.1228,-0.1092,-0.038
@@ -15,18 +15,18 @@ LogReg,SDV TVAE,Augmented,1,-0.0193,-0.0157,0.0007
 LogReg,SDV TVAE,Augmented,2,-0.0158,-0.0128,0.0013
 LogReg,SDV TVAE,TSTR,1,-0.0333,-0.027,-0.0017
 LogReg,SDV TVAE,TSTR,2,-0.0246,-0.0199,0.0003
-LogReg,VAE (ours),Augmented,1,-0.0053,-0.0043,0.0005
-LogReg,VAE (ours),Augmented,2,-0.0035,-0.0028,0.0003
-LogReg,VAE (ours),TSTR,1,-0.0035,-0.0028,0.0006
-LogReg,VAE (ours),TSTR,2,0.0,0.0,0.0003
+LogReg,VAE (ours),Augmented,1,-0.0035,-0.0028,0.0007
+LogReg,VAE (ours),Augmented,2,-0.0053,-0.0042,0.0002
+LogReg,VAE (ours),TSTR,1,-0.0105,-0.0084,0.0002
+LogReg,VAE (ours),TSTR,2,-0.007,-0.0056,-0.0003
 RandomForest,CTGAN,Augmented,1,-0.007,-0.0058,-0.0005
 RandomForest,CTGAN,Augmented,2,-0.0053,-0.0044,-0.0008
 RandomForest,CTGAN,TSTR,1,-0.0193,-0.0157,-0.011
 RandomForest,CTGAN,TSTR,2,-0.0228,-0.0186,-0.0123
-RandomForest,CVAE (ours),Augmented,1,-0.007,-0.0055,-0.0007
-RandomForest,CVAE (ours),Augmented,2,-0.0053,-0.0043,-0.0016
-RandomForest,CVAE (ours),TSTR,1,-0.0105,-0.0079,-0.0036
-RandomForest,CVAE (ours),TSTR,2,-0.0123,-0.0096,-0.0046
+RandomForest,CVAE (ours),Augmented,1,0.0,-0.0002,-0.0005
+RandomForest,CVAE (ours),Augmented,2,0.0018,0.0012,0.0001
+RandomForest,CVAE (ours),TSTR,1,-0.014,-0.0121,-0.001
+RandomForest,CVAE (ours),TSTR,2,-0.0105,-0.0093,-0.0017
 RandomForest,Gaussian Copula,Augmented,1,-0.0053,-0.0039,0.001
 RandomForest,Gaussian Copula,Augmented,2,0.0088,0.007,0.0011
 RandomForest,Gaussian Copula,TSTR,1,-0.0982,-0.0839,-0.0395
@@ -35,7 +35,7 @@ RandomForest,SDV TVAE,Augmented,1,-0.0018,-0.0014,-0.0003
 RandomForest,SDV TVAE,Augmented,2,-0.0035,-0.0032,-0.0005
 RandomForest,SDV TVAE,TSTR,1,-0.0228,-0.0199,-0.0037
 RandomForest,SDV TVAE,TSTR,2,-0.0246,-0.0214,-0.0025
-RandomForest,VAE (ours),Augmented,1,-0.0105,-0.0087,-0.0004
-RandomForest,VAE (ours),Augmented,2,-0.0123,-0.0101,-0.0006
-RandomForest,VAE (ours),TSTR,1,-0.0281,-0.0245,-0.0042
-RandomForest,VAE (ours),TSTR,2,-0.0246,-0.0217,-0.0042
+RandomForest,VAE (ours),Augmented,1,-0.014,-0.0116,-0.0007
+RandomForest,VAE (ours),Augmented,2,-0.0105,-0.0088,-0.0014
+RandomForest,VAE (ours),TSTR,1,-0.0246,-0.021,-0.0038
+RandomForest,VAE (ours),TSTR,2,-0.0228,-0.0192,-0.0026

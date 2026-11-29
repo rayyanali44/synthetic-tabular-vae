@@ -6,7 +6,7 @@ import torch.nn.functional as F
 from torch.utils.data import DataLoader, TensorDataset
 
 LOG2PI = float(np.log(2 * np.pi))
-
+LOG_SIGMA_LOW, LOG_SIGMA_HIGH = float(np.log(0.1)), 0.0
 
 class VAE(nn.Module):
     """VAE for tabular data. n_classes=0 -> plain VAE, n_classes>0 -> CVAE."""
@@ -25,11 +25,11 @@ class VAE(nn.Module):
             nn.Linear(hidden, hidden), nn.ReLU(),
             nn.Linear(hidden, input_dim),
         )
-        # learned decoder std per feature (shared across samples), clamped to [0.1, 1]
-        self.log_sigma = nn.Parameter(torch.zeros(input_dim))
+        # raw parameter; sigma = exp(LOW + (HIGH-LOW)*sigmoid(raw)), starts at sigma ~0.6
+        self.log_sigma = nn.Parameter(torch.full((input_dim,), 1.28))
 
     def _sigma_log(self):
-        return torch.clamp(self.log_sigma, float(np.log(0.1)), 0.0)
+        return LOG_SIGMA_LOW + (LOG_SIGMA_HIGH - LOG_SIGMA_LOW) * torch.sigmoid(self.log_sigma)
 
     def _onehot(self, y):
         return F.one_hot(y.long(), self.n_classes).float()

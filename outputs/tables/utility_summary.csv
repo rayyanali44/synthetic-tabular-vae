@@ -5,10 +5,10 @@ LogReg,CTGAN,Augmented,1,own,0.9825,0.0,0.9861,0.0,0.9962,0.0007
 LogReg,CTGAN,Augmented,2,own,0.9807,0.0039,0.9847,0.0032,0.9966,0.0006
 LogReg,CTGAN,TSTR,1,own,0.9316,0.0144,0.947,0.0113,0.9778,0.0056
 LogReg,CTGAN,TSTR,2,own,0.9246,0.0159,0.9415,0.0123,0.9784,0.0061
-LogReg,CVAE (ours),Augmented,1,own,0.9649,0.0107,0.9724,0.0085,0.9919,0.0013
-LogReg,CVAE (ours),Augmented,2,own,0.9684,0.01,0.9752,0.0079,0.9917,0.0007
-LogReg,CVAE (ours),TSTR,1,own,0.9561,0.0124,0.966,0.0096,0.9911,0.0006
-LogReg,CVAE (ours),TSTR,2,own,0.9632,0.0073,0.9713,0.0058,0.9916,0.0008
+LogReg,CVAE (ours),Augmented,1,own,0.9596,0.0133,0.9675,0.0108,0.9929,0.0022
+LogReg,CVAE (ours),Augmented,2,own,0.9456,0.0144,0.9559,0.0119,0.9921,0.0035
+LogReg,CVAE (ours),TSTR,1,own,0.9404,0.0169,0.9514,0.0142,0.9891,0.0037
+LogReg,CVAE (ours),TSTR,2,own,0.9386,0.0224,0.9498,0.019,0.9892,0.0055
 LogReg,Gaussian Copula,Augmented,1,own,0.9474,0.0,0.9589,0.0,0.9934,0.0
 LogReg,Gaussian Copula,Augmented,2,own,0.9386,0.0,0.951,0.0,0.9894,0.0
 LogReg,Gaussian Copula,TSTR,1,own,0.8596,0.0,0.8769,0.0,0.9573,0.0
@@ -18,18 +18,18 @@ LogReg,SDV TVAE,Augmented,1,own,0.9632,0.0096,0.9704,0.0078,0.9961,0.0004
 LogReg,SDV TVAE,Augmented,2,own,0.9667,0.0114,0.9733,0.0093,0.9966,0.0013
 LogReg,SDV TVAE,TSTR,1,own,0.9491,0.0169,0.9591,0.0138,0.9937,0.0026
 LogReg,SDV TVAE,TSTR,2,own,0.9579,0.019,0.9662,0.0155,0.9956,0.0029
-LogReg,VAE (ours),Augmented,1,pseudo,0.9772,0.0048,0.9819,0.0039,0.9959,0.0004
-LogReg,VAE (ours),Augmented,2,pseudo,0.9789,0.0048,0.9833,0.0039,0.9957,0.0002
-LogReg,VAE (ours),TSTR,1,pseudo,0.9789,0.0048,0.9833,0.0038,0.996,0.0009
-LogReg,VAE (ours),TSTR,2,pseudo,0.9825,0.0,0.9861,0.0,0.9957,0.0004
+LogReg,VAE (ours),Augmented,1,pseudo,0.9789,0.0048,0.9833,0.0039,0.9961,0.0008
+LogReg,VAE (ours),Augmented,2,pseudo,0.9772,0.0048,0.9819,0.0038,0.9956,0.0009
+LogReg,VAE (ours),TSTR,1,pseudo,0.9719,0.0073,0.9777,0.0059,0.9956,0.0006
+LogReg,VAE (ours),TSTR,2,pseudo,0.9754,0.0073,0.9806,0.0058,0.9951,0.0012
 RandomForest,CTGAN,Augmented,1,own,0.9474,0.0062,0.9583,0.0051,0.9931,0.0009
 RandomForest,CTGAN,Augmented,2,own,0.9491,0.0144,0.9597,0.0119,0.9928,0.0001
 RandomForest,CTGAN,TSTR,1,own,0.9351,0.0192,0.9484,0.0172,0.9826,0.0029
 RandomForest,CTGAN,TSTR,2,own,0.9316,0.0169,0.9455,0.0151,0.9813,0.0031
-RandomForest,CVAE (ours),Augmented,1,own,0.9474,0.0,0.9586,0.0003,0.9929,0.0008
-RandomForest,CVAE (ours),Augmented,2,own,0.9491,0.0073,0.9598,0.006,0.992,0.001
-RandomForest,CVAE (ours),TSTR,1,own,0.9439,0.0118,0.9562,0.0098,0.99,0.002
-RandomForest,CVAE (ours),TSTR,2,own,0.9421,0.0118,0.9545,0.0102,0.989,0.0014
+RandomForest,CVAE (ours),Augmented,1,own,0.9544,0.0096,0.9639,0.0079,0.9931,0.0005
+RandomForest,CVAE (ours),Augmented,2,own,0.9561,0.0,0.9653,0.0003,0.9937,0.0015
+RandomForest,CVAE (ours),TSTR,1,own,0.9404,0.0251,0.952,0.0208,0.9926,0.0017
+RandomForest,CVAE (ours),TSTR,2,own,0.9439,0.0171,0.9547,0.0145,0.9919,0.0013
 RandomForest,Gaussian Copula,Augmented,1,own,0.9491,0.0073,0.9602,0.0059,0.9945,0.0009
 RandomForest,Gaussian Copula,Augmented,2,own,0.9632,0.0039,0.971,0.0031,0.9947,0.0008
 RandomForest,Gaussian Copula,TSTR,1,own,0.8561,0.022,0.8802,0.0204,0.9541,0.005
@@ -39,7 +39,7 @@ RandomForest,SDV TVAE,Augmented,1,own,0.9526,0.0048,0.9626,0.0039,0.9933,0.0005
 RandomForest,SDV TVAE,Augmented,2,own,0.9509,0.0078,0.9608,0.0067,0.9931,0.0005
 RandomForest,SDV TVAE,TSTR,1,own,0.9316,0.0144,0.9442,0.0125,0.9899,0.0006
 RandomForest,SDV TVAE,TSTR,2,own,0.9298,0.0062,0.9427,0.0048,0.991,0.0009
-RandomForest,VAE (ours),Augmented,1,pseudo,0.9439,0.0048,0.9554,0.004,0.9932,0.0009
-RandomForest,VAE (ours),Augmented,2,pseudo,0.9421,0.0048,0.954,0.004,0.993,0.0007
-RandomForest,VAE (ours),TSTR,1,pseudo,0.9263,0.0133,0.9396,0.0123,0.9894,0.0015
-RandomForest,VAE (ours),TSTR,2,pseudo,0.9298,0.0107,0.9424,0.0098,0.9894,0.0024
+RandomForest,VAE (ours),Augmented,1,pseudo,0.9404,0.0073,0.9525,0.0061,0.9929,0.0009
+RandomForest,VAE (ours),Augmented,2,pseudo,0.9439,0.01,0.9553,0.0082,0.9922,0.0008
+RandomForest,VAE (ours),TSTR,1,pseudo,0.9298,0.0088,0.9431,0.0076,0.9897,0.0017
+RandomForest,VAE (ours),TSTR,2,pseudo,0.9316,0.0073,0.9448,0.0059,0.9909,0.0019
